@@ -1,121 +1,37 @@
-👋 Hi, I'm Tunisia Johnson (@Msinfiniti50)
-Computer Science Student | Cybersecurity Enthusiast | Data Analyst Trainee | Problem Solver
+# Hi, I'm Tunisia Johnson 👋
 
-I'm currently pursuing my Bachelor's degree in Computer Science with an emphasis in Cybersecurity at the University of Missouri–St. Louis (UMSL). My goal is to build a career protecting systems, data, and people from evolving cyber threats while continuing to grow my skills in software development, security analysis, and risk management.
+**IT support · Cybersecurity · Full-stack development**
 
-Before transitioning into tech, I spent more than 25 years in the transportation and logistics industry, including owning and operating a trucking company. That experience taught me leadership, problem-solving, risk assessment, and how to make critical decisions under pressure—skills that continue to serve me well in cybersecurity and technology.
+I spent more than 25 years in transportation and logistics, including owning and running a trucking company. These days, the problems I’m working on look a little different. When someone can’t sign in, I want to know where things broke, how to fix them, and how to explain the fix to the person waiting on it.
 
-I'm currently completing a Data Analyst training program with Cigna Group, where I'm gaining hands-on experience working with data, reporting, analytics, and business processes while strengthening my technical and professional skills.
+I’m studying computer science with an emphasis in cybersecurity at the University of Missouri–St. Louis. Before that, as an audit analyst at Bank of America, I investigated account discrepancies and documented what I found. I use those same habits when I troubleshoot software or work through a security finding in my lab.
 
-💻 Technical Skills
-Cybersecurity
-Risk Analysis & Risk Management
-Security Awareness
-Threat Analysis
-Vulnerability Assessment
-Identity & Access Management (IAM)
-Authentication & Authorization
-Multi-Factor Authentication (MFA)
-Role-Based Access Control (RBAC)
-Networking & Security Tools
-Wireshark
-Nmap
-Burp Suite (Foundational Knowledge)
-Metasploit (Foundational Knowledge)
-Programming & Development
-Java
-Python
-JavaScript
-React
-Spring Boot
-SQL
-HTML/CSS
-Bash
-Databases
-MySQL
-SQL Database Design
-Database Security Concepts
-Operating Systems
-Linux
-Windows
-Tools & Platforms
-Git
-GitHub
-IntelliJ IDEA
-VS Code
-MySQL Workbench
-🚀 Featured Project
-Treasured Chest | LaunchCode Capstone Project
+## What I’ve built
 
-A full-stack digital scrapbook application built with React, Spring Boot, and MySQL.
+### Active Directory lab
 
-Key Contributions:
+I built a Windows Server 2025 domain with five organizational units, four user accounts, and a security group. I configured DNS on a Windows 11 client, joined it to the domain, and verified that a domain user could sign in. I also used Group Policy to enforce account lockout.
 
-Implemented secure user authentication and session management.
-Developed role-based access controls to manage user permissions.
-Designed and integrated database functionality for storing user-generated content.
-Collaborated within an Agile development team to build scalable application features.
-Applied secure coding practices and data protection principles throughout development.
-💼 Professional Experience
-Data Analyst Trainee | Cigna Group
+### MindWave · The Cigna Group
 
-May 2026 – August 2026
+During my training with The Cigna Group (May–August 2026), I helped build MindWave in React and TypeScript. I integrated Amazon Cognito for sign-in and protected pages, traced authentication and API routing issues, and reviewed fixes with teammates through GitHub pull requests.
 
-Working with business and operational data to support decision-making.
-Learning data analysis, reporting, and enterprise business processes.
-Collaborating with professionals across multiple teams to solve real-world business challenges.
-Audit Analyst | Bank of America
+### Vulnerability management lab
 
-June 2021 – September 2023
+I ran credentialed and unauthenticated Nessus scans against my Windows lab. I tracked Critical and High findings in a remediation log, patched and hardened the affected hosts, then rescanned to check which findings had cleared.
 
-Conducted risk reviews and compliance assessments.
-Analyzed large datasets to identify irregularities and potential risks.
-Supported financial reporting accuracy and internal control processes.
-Assisted with investigations involving operational and compliance concerns.
-Mortgage Specialist | U.S. Bank
+### [Treasured Chest](https://github.com/Msinfiniti50/TreasuredChest) · LaunchCode capstone
 
-January 2020 – May 2021
+I helped build a digital scrapbook with React, Spring Boot, and MySQL. My work included managing sign-in sessions, setting permissions by role, and connecting user-created content to the database.
 
-Managed sensitive financial information while maintaining regulatory compliance.
-Worked closely with customers and lenders throughout the mortgage process.
-Supported data integrity and documentation accuracy.
-🎓 Education
-University of Missouri–St. Louis (UMSL)
+### CyberSmart Families
 
-Bachelor of Science in Computer Science
-Emphasis: Cybersecurity
-Expected Graduation: TBD
+I founded CyberSmart Families to help families stay safer online. I create plain-language lessons on scams, privacy, and online safety, along with guided activities that let people practice using their phones and computers.
 
-LaunchCode
+## What I’m learning
 
-Web Development Program
-2024
+I’m preparing for Security+ and building my skills in Python automation, network defense, and incident response. I’m especially interested in how a SOC analyst decides which alerts need a closer look and documents the evidence behind that decision.
 
-📚 Current Learning Goals
-Security+
-Secure Software Development
-Cloud Security
-Network Defense
-Penetration Testing Fundamentals
-Python Automation
-Threat Detection & Incident Response
-🌱 Interests
-Cybersecurity
-Software Development
-Data Analytics
-Technology
-Historic Preservation
-Home Renovation Projects
-Continuous Learning
-🤝 Let's Connect
+Outside of tech, I enjoy historic preservation and home renovation projects.
 
-I'm always interested in connecting with fellow students, developers, cybersecurity professionals, and technology enthusiasts.
-
-📧 Email: hjones0973@gmail.com
-
-Thanks for stopping by my GitHub!
-
-<!---
-Msinfiniti50/Msinfiniti50 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/tunisia-johnson-2192a120b/) · [Email me](mailto:hjones0973@gmail.com)
