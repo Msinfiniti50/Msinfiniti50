@@ -34,4 +34,4 @@ I’m preparing for Security+ and building my skills in Python automation, netwo
 
 Outside of tech, I enjoy historic preservation and home renovation projects.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/tunisia-johnson-2192a120b/) · [Email me](mailto:hjones0973@gmail.com)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/tunisia-m-johnson/) · [Email me](mailto:hjones0973@gmail.com)
